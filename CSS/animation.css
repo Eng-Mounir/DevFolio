@@ -1,0 +1,217 @@
+.hero-section .container p::after {
+  content: "|";
+  animation: typing 12s steps(1, end) infinite;
+  white-space: pre;
+}
+@keyframes typing {
+
+  /* ----- Developer ----- */
+  0% {
+    content: "|";
+  }
+
+  2% {
+    content: "D|";
+  }
+
+  4% {
+    content: "De|";
+  }
+
+  6% {
+    content: "Dev|";
+  }
+
+  8% {
+    content: "Deve|";
+  }
+
+  10% {
+    content: "Devel|";
+  }
+
+  12% {
+    content: "Develo|";
+  }
+
+  14% {
+    content: "Develop|";
+  }
+
+  16% {
+    content: "Develope|";
+  }
+
+  18% {
+    content: "Developer|";
+  }
+
+  20% {
+    content: "Developer|";
+  }
+
+  /* hold */
+  22% {
+    content: "Develope|";
+  }
+
+  24% {
+    content: "Develop|";
+  }
+
+  26% {
+    content: "Develo|";
+  }
+
+  28% {
+    content: "Devel|";
+  }
+
+  30% {
+    content: "Deve|";
+  }
+
+  32% {
+    content: "Dev|";
+  }
+
+  34% {
+    content: "De|";
+  }
+
+  36% {
+    content: "D|";
+  }
+
+  38% {
+    content: "|";
+  }
+
+  /* ----- Designer ----- */
+  40% {
+    content: "D|";
+  }
+
+  42% {
+    content: "De|";
+  }
+
+  44% {
+    content: "Des|";
+  }
+
+  46% {
+    content: "Desi|";
+  }
+
+  48% {
+    content: "Desig|";
+  }
+
+  50% {
+    content: "Design|";
+  }
+
+  52% {
+    content: "Designe|";
+  }
+
+  54% {
+    content: "Designer|";
+  }
+
+  56% {
+    content: "Designer|";
+  }
+
+  /* hold */
+  58% {
+    content: "Designe|";
+  }
+
+  60% {
+    content: "Design|";
+  }
+
+  62% {
+    content: "Desig|";
+  }
+
+  64% {
+    content: "Desi|";
+  }
+
+  66% {
+    content: "Des|";
+  }
+
+  68% {
+    content: "De|";
+  }
+
+  70% {
+    content: "D|";
+  }
+
+  72% {
+    content: "|";
+  }
+
+  /* ----- Freelancer ----- */
+  74% {
+    content: "F|";
+  }
+
+  76% {
+    content: "Fr|";
+  }
+
+  78% {
+    content: "Fre|";
+  }
+
+  80% {
+    content: "Free|";
+  }
+
+  82% {
+    content: "Freel|";
+  }
+
+  84% {
+    content: "Freela|";
+  }
+
+  86% {
+    content: "Freelan|";
+  }
+
+  88% {
+    content: "Freelanc|";
+  }
+
+  90% {
+    content: "Freelance|";
+  }
+
+  92% {
+    content: "Freelancer|";
+  }
+
+  94% {
+    content: "Freelancer|";
+  }
+
+  /* hold */
+  96% {
+    content: "Freelance|";
+  }
+
+  98% {
+    content: "Freelanc|";
+  }
+
+  100% {
+    content: "|";
+  }
+}
